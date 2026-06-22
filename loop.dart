@@ -1,7 +1,7 @@
 void main() {
   print("========for loop========");
   for (int i = 1; i < 10; i++) {
-    print(i);
+
   }
   print("=========while loop====");
   int j = 1;
@@ -14,4 +14,5 @@ void main() {
   do {
     print(i);
   } while (i < 5);
+  print("Object");
 }
